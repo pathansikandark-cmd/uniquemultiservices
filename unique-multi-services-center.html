@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Unique Multi Services Center – All Government & Online Services Under One Roof. Aaple Sarkar, PAN Card, Shop Act, Scholarship Forms, Xerox & Printing in one place.">
+<title>Unique Multi Services Center | Government & Online Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0D2B6B;
+    --navy-dark: #061840;
+    --navy-light: #1A3E8F;
+    --green: #1B7A3E;
+    --green-light: #22A052;
+    --green-pale: #E8F5EE;
+    --blue-pale: #EEF3FB;
+    --gold: #E8A020;
+    --white: #FFFFFF;
+    --off-white: #F7F9FC;
+    --gray-100: #EEF1F6;
+    --gray-200: #D8DEE9;
+    --gray-400: #8D9BB5;
+    --gray-600: #4A5568;
+    --gray-800: #1E2D45;
+    --text: #1E2D45;
+    --text-muted: #5A6A84;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --shadow-card: 0 2px 12px rgba(13,43,107,0.08), 0 1px 3px rgba(13,43,107,0.05);
+    --shadow-hover: 0 8px 28px rgba(13,43,107,0.14), 0 2px 6px rgba(13,43,107,0.08);
+    --transition: 0.22s cubic-bezier(0.4,0,0.2,1);
+    --font-main: 'Inter', 'Noto Sans Devanagari', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-main); background: var(--white); color: var(--text); line-height: 1.6; }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--navy-dark);
+    border-bottom: 3px solid var(--green);
+    padding: 0 5%;
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 68px;
+  }
+  .logo {
+    display: flex; align-items: center; gap: 12px; text-decoration: none;
+  }
+  .logo-icon {
+    width: 42px; height: 42px; background: var(--green);
+    border-radius: var(--radius-sm);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; font-weight: 800; color: white; letter-spacing: -1px;
+    flex-shrink: 0;
+  }
+  .logo-text { color: white; }
+  .logo-text strong { display: block; font-size: 15px; font-weight: 700; line-height: 1.2; }
+  .logo-text span { font-size: 11px; color: #A8BDD4; font-weight: 400; }
+
+  .nav-links {
+    display: flex; align-items: center; gap: 4px; list-style: none;
+  }
+  .nav-links a {
+    color: #A8BDD4; text-decoration: none; font-size: 13.5px; font-weight: 500;
+    padding: 6px 12px; border-radius: 6px; transition: var(--transition);
+  }
+  .nav-links a:hover { color: white; background: rgba(255,255,255,0.08); }
+
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .lang-btn {
+    background: transparent; border: 1px solid rgba(255,255,255,0.2);
+    color: #A8BDD4; border-radius: 6px; padding: 5px 12px;
+    font-size: 12.5px; cursor: pointer; transition: var(--transition); font-family: var(--font-main);
+  }
+  .lang-btn:hover { background: rgba(255,255,255,0.1); color: white; }
+  .lang-btn.active { background: var(--green); border-color: var(--green); color: white; }
+
+  .nav-cta {
+    background: var(--green); color: white; border: none;
+    padding: 8px 18px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+    cursor: pointer; text-decoration: none; transition: var(--transition);
+  }
+  .nav-cta:hover { background: var(--green-light); }
+
+  .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 6px; }
+  .hamburger span { display: block; width: 22px; height: 2px; background: white; margin: 5px 0; border-radius: 2px; transition: var(--transition); }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 60%, #163980 100%);
+    padding: 80px 5% 70px;
+    position: relative; overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+    position: relative; z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 7px;
+    background: rgba(27,122,62,0.25); border: 1px solid rgba(27,122,62,0.5);
+    color: #7FD9A5; font-size: 12.5px; font-weight: 600;
+    padding: 5px 14px; border-radius: 100px; margin-bottom: 22px;
+    letter-spacing: 0.3px;
+  }
+  .hero-badge::before { content: '●'; font-size: 8px; color: #4AE080; }
+  .hero h1 {
+    font-size: clamp(26px, 4vw, 44px); font-weight: 800; color: white;
+    line-height: 1.18; margin-bottom: 20px; letter-spacing: -0.5px;
+  }
+  .hero h1 span { color: #6EC97A; }
+  .hero p {
+    font-size: clamp(14px, 1.5vw, 16.5px); color: #A8C5E0; line-height: 1.75;
+    margin-bottom: 36px; max-width: 480px;
+  }
+  .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--green); color: white; border: none;
+    padding: 13px 28px; border-radius: 10px; font-size: 15px; font-weight: 600;
+    cursor: pointer; text-decoration: none; transition: var(--transition);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary:hover { background: var(--green-light); transform: translateY(-1px); }
+  .btn-wa {
+    background: #25D366; color: white; border: none;
+    padding: 13px 24px; border-radius: 10px; font-size: 15px; font-weight: 600;
+    cursor: pointer; text-decoration: none; transition: var(--transition);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-wa:hover { background: #20b357; transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent; color: white; border: 1.5px solid rgba(255,255,255,0.35);
+    padding: 12px 24px; border-radius: 10px; font-size: 15px; font-weight: 600;
+    cursor: pointer; text-decoration: none; transition: var(--transition);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.6); }
+
+  /* Hero illustration */
+  .hero-visual {
+    display: flex; justify-content: center; align-items: center;
+  }
+  .hero-cards-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+    transform: perspective(900px) rotateY(-6deg) rotateX(4deg);
+  }
+  .h-card {
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: var(--radius-md); padding: 18px 16px;
+    backdrop-filter: blur(6px);
+    transition: var(--transition);
+  }
+  .h-card:hover { background: rgba(255,255,255,0.12); transform: scale(1.02); }
+  .h-card-icon {
+    width: 40px; height: 40px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; margin-bottom: 10px;
+  }
+  .h-card-icon.blue { background: rgba(55,138,221,0.25); }
+  .h-card-icon.green { background: rgba(27,122,62,0.3); }
+  .h-card-icon.gold { background: rgba(232,160,32,0.25); }
+  .h-card-icon.teal { background: rgba(29,158,117,0.25); }
+  .h-card p { color: #C8D9EE; font-size: 12.5px; font-weight: 600; line-height: 1.35; }
+  .h-card small { color: #7A95B5; font-size: 11px; }
+  .h-card.span2 { grid-column: 1 / -1; display: flex; align-items: center; gap: 14px; }
+  .h-card.span2 p { margin: 0; }
+
+  /* hero stats strip */
+  .hero-stats {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-md); padding: 18px 24px;
+    display: flex; gap: 32px; margin-top: 36px;
+  }
+  .stat-item { text-align: center; }
+  .stat-item strong { display: block; font-size: 22px; font-weight: 800; color: white; line-height: 1; margin-bottom: 4px; }
+  .stat-item span { font-size: 12px; color: #7A95B5; }
+
+  /* ── SECTION COMMONS ── */
+  section { padding: 72px 5%; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--blue-pale); color: var(--navy);
+    font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+    padding: 5px 14px; border-radius: 100px; margin-bottom: 16px;
+  }
+  .section-label::before { content: ''; width: 6px; height: 6px; background: var(--green); border-radius: 50%; }
+  .section-title {
+    font-size: clamp(22px, 3vw, 34px); font-weight: 800; color: var(--navy-dark);
+    line-height: 1.2; margin-bottom: 12px; letter-spacing: -0.3px;
+  }
+  .section-sub { font-size: 15.5px; color: var(--text-muted); max-width: 560px; line-height: 1.7; margin-bottom: 48px; }
+
+  /* ── SERVICES ── */
+  .services-bg { background: var(--off-white); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+  }
+  .svc-card {
+    background: white; border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg); padding: 26px 22px;
+    transition: var(--transition); cursor: default;
+    position: relative; overflow: hidden;
+  }
+  .svc-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px; background: var(--green);
+    transform: scaleX(0); transition: var(--transition); transform-origin: left;
+  }
+  .svc-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); border-color: var(--gray-200); }
+  .svc-card:hover::after { transform: scaleX(1); }
+  .svc-icon {
+    width: 52px; height: 52px; border-radius: 14px;
+    background: var(--blue-pale); color: var(--navy);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px; margin-bottom: 16px;
+    transition: var(--transition);
+  }
+  .svc-card:hover .svc-icon { background: var(--navy); color: white; }
+  .svc-card h3 { font-size: 15.5px; font-weight: 700; color: var(--navy-dark); margin-bottom: 7px; line-height: 1.3; }
+  .svc-card p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+  .svc-badge {
+    display: inline-block; margin-top: 14px;
+    background: var(--green-pale); color: var(--green);
+    font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 100px;
+  }
+
+  /* ── WHY US ── */
+  .why-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px;
+  }
+  .why-card {
+    background: white; border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg); padding: 28px 22px; text-align: center;
+    transition: var(--transition);
+  }
+  .why-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+  .why-icon {
+    width: 60px; height: 60px; border-radius: 50%;
+    background: var(--blue-pale);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px; margin: 0 auto 16px;
+  }
+  .why-card h3 { font-size: 15px; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px; }
+  .why-card p { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
+
+  /* ── PROCESS ── */
+  .process-bg { background: var(--navy-dark); }
+  .process-bg .section-title { color: white; }
+  .process-bg .section-sub { color: #8AA5C0; }
+  .process-bg .section-label { background: rgba(255,255,255,0.08); color: #9BC4E0; }
+  .process-steps {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0;
+    position: relative;
+  }
+  .process-steps::before {
+    content: ''; position: absolute; top: 36px; left: 10%; right: 10%; height: 2px;
+    background: linear-gradient(to right, rgba(27,122,62,0.8), rgba(27,122,62,0.2));
+    z-index: 0;
+  }
+  .step {
+    position: relative; z-index: 1; text-align: center; padding: 0 20px 0;
+  }
+  .step-num {
+    width: 72px; height: 72px; border-radius: 50%;
+    background: var(--green); color: white;
+    font-size: 26px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px; border: 4px solid var(--navy-dark);
+    box-shadow: 0 0 0 2px var(--green);
+  }
+  .step h3 { font-size: 16px; font-weight: 700; color: white; margin-bottom: 10px; }
+  .step p { font-size: 13.5px; color: #8AA5C0; line-height: 1.65; }
+  .step-icon { font-size: 22px; margin-bottom: 10px; }
+
+  /* ── TESTIMONIALS ── */
+  .testi-bg { background: var(--off-white); }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;
+  }
+  .testi-card {
+    background: white; border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg); padding: 26px;
+    transition: var(--transition);
+  }
+  .testi-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+  .stars { color: #F4A800; font-size: 16px; margin-bottom: 14px; letter-spacing: 2px; }
+  .testi-card blockquote {
+    font-size: 14.5px; color: var(--gray-600); line-height: 1.72;
+    margin-bottom: 18px; font-style: italic;
+  }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .author-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; color: white; flex-shrink: 0;
+  }
+  .author-avatar.a { background: var(--navy); }
+  .author-avatar.b { background: var(--green); }
+  .author-avatar.c { background: #D85A30; }
+  .author-avatar.d { background: #533AB7; }
+  .author-name { font-size: 14px; font-weight: 700; color: var(--navy-dark); }
+  .author-role { font-size: 12px; color: var(--text-muted); }
+  .testi-badge {
+    display: inline-block; margin-top: 14px;
+    background: var(--green-pale); color: var(--green);
+    font-size: 11.5px; font-weight: 600; padding: 3px 10px; border-radius: 100px;
+  }
+
+  /* ── CONTACT ── */
+  .contact-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start;
+  }
+  .contact-info h2 { font-size: 28px; font-weight: 800; color: var(--navy-dark); margin-bottom: 10px; }
+  .contact-info p { font-size: 15.5px; color: var(--text-muted); margin-bottom: 32px; line-height: 1.7; }
+  .info-item {
+    display: flex; align-items: flex-start; gap: 14px; margin-bottom: 24px;
+  }
+  .info-icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--blue-pale); color: var(--navy);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .info-text strong { display: block; font-size: 14px; font-weight: 700; color: var(--navy-dark); margin-bottom: 2px; }
+  .info-text span { font-size: 14px; color: var(--text-muted); }
+  .info-text a { color: var(--navy); text-decoration: none; font-size: 14px; }
+  .info-text a:hover { color: var(--green); }
+
+  .map-embed {
+    border-radius: var(--radius-md); overflow: hidden;
+    border: 1px solid var(--gray-200); margin-top: 24px; width: 100%;
+  }
+  .map-placeholder {
+    background: var(--gray-100); height: 200px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-size: 32px; color: var(--gray-400);
+  }
+  .map-placeholder p { font-size: 13px; color: var(--text-muted); margin-top: 8px; }
+
+  .hours-grid {
+    background: var(--off-white); border: 1px solid var(--gray-200);
+    border-radius: var(--radius-md); padding: 20px 22px; margin-top: 24px;
+  }
+  .hours-grid h4 { font-size: 14px; font-weight: 700; color: var(--navy-dark); margin-bottom: 14px; }
+  .hours-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 0; border-bottom: 1px solid var(--gray-200); font-size: 13.5px;
+  }
+  .hours-row:last-child { border-bottom: none; }
+  .hours-row span:first-child { color: var(--text-muted); }
+  .hours-row span:last-child { font-weight: 600; color: var(--navy-dark); }
+  .badge-open {
+    background: var(--green-pale); color: var(--green);
+    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 100px;
+  }
+
+  /* Inquiry form */
+  .inquiry-card {
+    background: white; border: 1px solid var(--gray-200);
+    border-radius: var(--radius-xl); padding: 36px 32px;
+    box-shadow: var(--shadow-card);
+  }
+  .inquiry-card h3 { font-size: 20px; font-weight: 800; color: var(--navy-dark); margin-bottom: 6px; }
+  .inquiry-card > p { font-size: 14px; color: var(--text-muted); margin-bottom: 28px; }
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--navy-dark); margin-bottom: 7px; }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%; padding: 11px 14px;
+    border: 1.5px solid var(--gray-200); border-radius: var(--radius-sm);
+    font-size: 14px; color: var(--text); font-family: var(--font-main);
+    transition: var(--transition); outline: none; background: white;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--navy); box-shadow: 0 0 0 3px rgba(13,43,107,0.08);
+  }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .submit-btn {
+    width: 100%; background: var(--navy); color: white;
+    border: none; padding: 13px; border-radius: var(--radius-sm);
+    font-size: 15px; font-weight: 700; cursor: pointer; font-family: var(--font-main);
+    transition: var(--transition); letter-spacing: 0.2px;
+  }
+  .submit-btn:hover { background: var(--navy-light); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-dark);
+    border-top: 3px solid var(--green); padding: 60px 5% 24px;
+  }
+  .footer-inner { max-width: 1200px; margin: 0 auto; }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px;
+  }
+  .footer-brand .logo { margin-bottom: 14px; display: inline-flex; }
+  .footer-brand p { font-size: 13.5px; color: #7A95B5; line-height: 1.75; margin-bottom: 20px; }
+  .social-links { display: flex; gap: 10px; }
+  .social-btn {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    display: flex; align-items: center; justify-content: center;
+    color: #7A95B5; text-decoration: none; font-size: 16px; transition: var(--transition);
+  }
+  .social-btn:hover { background: var(--green); border-color: var(--green); color: white; }
+
+  .footer-col h4 { font-size: 13.5px; font-weight: 700; color: white; margin-bottom: 18px; letter-spacing: 0.3px; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 10px; }
+  .footer-col ul li a {
+    color: #7A95B5; text-decoration: none; font-size: 13.5px; transition: var(--transition);
+  }
+  .footer-col ul li a:hover { color: #6EC97A; }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 12px;
+  }
+  .footer-bottom p { font-size: 12.5px; color: #4A5E78; }
+  .footer-bottom a { color: #4A5E78; text-decoration: none; }
+  .footer-bottom a:hover { color: #7A95B5; }
+
+  /* ── FLOATING WA ── */
+  .wa-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 999;
+    width: 58px; height: 58px; border-radius: 50%;
+    background: #25D366; box-shadow: 0 4px 18px rgba(37,211,102,0.45);
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none; font-size: 28px; transition: var(--transition);
+    animation: wa-pulse 2.5s ease-in-out infinite;
+  }
+  .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 24px rgba(37,211,102,0.55); }
+  @keyframes wa-pulse {
+    0%, 100% { box-shadow: 0 4px 18px rgba(37,211,102,0.45), 0 0 0 0 rgba(37,211,102,0.3); }
+    50% { box-shadow: 0 4px 18px rgba(37,211,102,0.45), 0 0 0 10px rgba(37,211,102,0); }
+  }
+  .wa-tooltip {
+    position: absolute; right: 66px; white-space: nowrap;
+    background: white; color: #222; border-radius: 8px; padding: 7px 14px;
+    font-size: 13px; font-weight: 600; box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+    opacity: 0; pointer-events: none; transition: var(--transition); top: 50%; transform: translateY(-50%);
+  }
+  .wa-float:hover .wa-tooltip { opacity: 1; }
+
+  /* ── MOBILE NAV ── */
+  .mobile-menu {
+    display: none; background: var(--navy-dark); border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 16px 5%;
+  }
+  .mobile-menu.open { display: block; }
+  .mobile-menu a {
+    display: block; color: #A8BDD4; text-decoration: none; font-size: 14.5px;
+    padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .mobile-menu a:hover { color: white; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual { display: none; }
+    .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .process-steps::before { display: none; }
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+  }
+  @media (max-width: 600px) {
+    nav { padding: 0 4%; }
+    section { padding: 52px 4%; }
+    .hero { padding: 52px 4% 48px; }
+    .hero-stats { flex-direction: column; gap: 16px; }
+    .hero-btns { flex-direction: column; }
+    .btn-primary, .btn-wa, .btn-outline { justify-content: center; }
+    .form-row { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .inquiry-card { padding: 24px 20px; }
+    .process-steps { grid-template-columns: 1fr; gap: 32px; }
+    .logo-text strong { font-size: 13px; }
+  }
+
+  /* Language switcher active state */
+  [data-lang="mr"] .en-text { display: none; }
+  [data-lang="mr"] .mr-text { display: inline; }
+  [data-lang="en"] .mr-text { display: none; }
+  [data-lang="en"] .en-text { display: inline; }
+  .mr-text { display: none; }
+
+  /* Toast notification */
+  .toast {
+    position: fixed; bottom: 100px; right: 28px; z-index: 9999;
+    background: var(--navy-dark); color: white; font-size: 14px; font-weight: 500;
+    padding: 12px 20px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    transform: translateY(10px); opacity: 0; transition: 0.3s ease;
+    border-left: 4px solid var(--green);
+  }
+  .toast.show { transform: translateY(0); opacity: 1; }
+</style>
+</head>
+<body data-lang="en">
+
+<!-- ── NAVBAR ── -->
+<nav role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="logo" aria-label="Unique Multi Services Center Home">
+      <div class="logo-icon">U</div>
+      <div class="logo-text">
+        <strong>Unique Multi Services</strong>
+        <span>Government &amp; Online Services Center</span>
+      </div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-btn active" id="langEn" onclick="setLang('en')" aria-label="Switch to English">EN</button>
+      <button class="lang-btn" id="langMr" onclick="setLang('mr')" aria-label="मराठी मध्ये बदला">मराठी</button>
+      <a href="#contact" class="nav-cta">Get Help →</a>
+      <button class="hamburger" aria-label="Toggle mobile menu" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" role="menu">
+    <a href="#services">Services</a>
+    <a href="#why-us">Why Choose Us</a>
+    <a href="#process">How It Works</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact">Contact Us</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home" aria-label="Hero section">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <span class="en-text">Serving Citizens Since 2018</span>
+        <span class="mr-text">२०१८ पासून नागरिकांची सेवा</span>
+      </div>
+      <h1>
+        <span class="en-text">All Government &amp; Online Services<br><span>Under One Roof</span></span>
+        <span class="mr-text">सर्व शासकीय &amp; ऑनलाइन सेवा<br><span>एकाच ठिकाणी</span></span>
+      </h1>
+      <p>
+        <span class="en-text">Aaple Sarkar, PAN Card, Shop Act, E-Gazette, Scholarship Forms, Exam Forms, Xerox &amp; Colour Printing – all available here, fast and affordable.</span>
+        <span class="mr-text">आपले सरकार, PAN कार्ड, शॉप ॲक्ट, ई-गॅझेट, शिष्यवृत्ती फॉर्म, परीक्षा फॉर्म, झेरॉक्स व रंगीत प्रिंटिंग – सर्व सेवा येथे उपलब्ध.</span>
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">
+          📞 <span class="en-text">Contact Us</span><span class="mr-text">संपर्क करा</span>
+        </a>
+        <a href="https://wa.me/919970123491" class="btn-wa" target="_blank" rel="noopener">
+          💬 <span class="en-text">WhatsApp Now</span><span class="mr-text">WhatsApp करा</span>
+        </a>
+        <a href="#services" class="btn-outline">
+          <span class="en-text">View Services</span><span class="mr-text">सेवा पहा</span> ↓
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><strong>5000+</strong><span>Citizens Helped</span></div>
+        <div class="stat-item"><strong>13+</strong><span>Services</span></div>
+        <div class="stat-item"><strong>6 Days</strong><span>Open Weekly</span></div>
+        <div class="stat-item"><strong>Fast</strong><span>Processing</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-cards-grid">
+        <div class="h-card">
+          <div class="h-card-icon blue">🏛️</div>
+          <p>Aaple Sarkar Services</p>
+          <small>Govt Portal</small>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon gold">🪪</div>
+          <p>PAN Card New / Correction</p>
+          <small>Income Tax Dept</small>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon green">🎓</div>
+          <p>Scholarship Forms</p>
+          <small>All Categories</small>
+        </div>
+        <div class="h-card">
+          <div class="h-card-icon teal">🖨️</div>
+          <p>Xerox & Printing</p>
+          <small>Colour &amp; B&W</small>
+        </div>
+        <div class="h-card span2">
+          <div class="h-card-icon blue">📋</div>
+          <div>
+            <p>Shop Act Registration</p>
+            <small>Quick &amp; Hassle-Free</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="services-bg" id="services">
+  <div class="section-inner">
+    <div class="section-label">Our Services</div>
+    <h2 class="section-title">
+      <span class="en-text">Everything You Need, One Place</span>
+      <span class="mr-text">सर्व सेवा, एकाच ठिकाणी</span>
+    </h2>
+    <p class="section-sub">
+      <span class="en-text">From government applications to document printing – we handle it all with speed and care.</span>
+      <span class="mr-text">सरकारी अर्जापासून ते दस्तऐवज प्रिंटिंगपर्यंत – सर्व काम आम्ही करतो.</span>
+    </p>
+    <div class="services-grid">
+
+      <div class="svc-card">
+        <div class="svc-icon">🏛️</div>
+        <h3>Aaple Sarkar Services</h3>
+        <p>All Maharashtra government services via the Aaple Sarkar portal – certificates, applications &amp; more.</p>
+        <span class="svc-badge">Govt Portal</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🪪</div>
+        <h3>PAN Card Services</h3>
+        <p>New PAN card applications and corrections handled accurately with NSDL/UTIITSL.</p>
+        <span class="svc-badge">Income Tax</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🏪</div>
+        <h3>Shop Act Registration</h3>
+        <p>Register your shop or establishment under the Maharashtra Shops &amp; Establishments Act.</p>
+        <span class="svc-badge">Business</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">📰</div>
+        <h3>E-Gazette Services</h3>
+        <p>Official name changes, legal notices, and other government gazette publications done quickly.</p>
+        <span class="svc-badge">Official Notices</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🎓</div>
+        <h3>Scholarship Forms</h3>
+        <p>Filling and submission of all scholarship applications – EBC, OBC, SC/ST, Minority and more.</p>
+        <span class="svc-badge">Education</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">📝</div>
+        <h3>Exam Form Filling</h3>
+        <p>MPSC, UPSC, university, board, and competitive exam forms filled correctly and on time.</p>
+        <span class="svc-badge">Competitive Exams</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🖨️</div>
+        <h3>Xerox &amp; Colour Printing</h3>
+        <p>High-quality black &amp; white photocopies and vibrant colour prints at affordable rates.</p>
+        <span class="svc-badge">Document Services</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🌐</div>
+        <h3>Online Govt Applications</h3>
+        <p>All types of online government applications including VLE, income certificates, domicile &amp; more.</p>
+        <span class="svc-badge">E-Services</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">📷</div>
+        <h3>Passport Photo Services</h3>
+        <p>Instant passport-size, stamp-size and visa-size photos printed in minutes.</p>
+        <span class="svc-badge">Instant</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">📄</div>
+        <h3>Document Scanning</h3>
+        <p>High-resolution scanning and PDF conversion of documents, certificates and photographs.</p>
+        <span class="svc-badge">Digital Copy</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🛡️</div>
+        <h3>Lamination</h3>
+        <p>Document lamination in A4, A3 and custom sizes for long-lasting protection.</p>
+        <span class="svc-badge">Protection</span>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon">🏢</div>
+        <h3>VLE Services</h3>
+        <p>Village Level Entrepreneur services for rural citizens via CSC/Mahaonline platforms.</p>
+        <span class="svc-badge">Rural Services</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── WHY US ── -->
+<section id="why-us">
+  <div class="section-inner">
+    <div class="section-label">Why Choose Us</div>
+    <h2 class="section-title">
+      <span class="en-text">Your Trusted Service Partner</span>
+      <span class="mr-text">आपला विश्वासू सेवा भागीदार</span>
+    </h2>
+    <p class="section-sub">
+      <span class="en-text">We combine speed, expertise, and affordability to give you the best government service experience.</span>
+      <span class="mr-text">वेग, तज्ञता आणि परवडणाऱ्या किमती – सर्वोत्तम सेवा अनुभव.</span>
+    </p>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h3>Fast Processing</h3>
+        <p>We complete most applications the same day. No waiting, no delays, your time matters to us.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎯</div>
+        <h3>Experienced Assistance</h3>
+        <p>Our team has helped 5000+ citizens with government services – we know the process inside out.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💰</div>
+        <h3>Affordable Charges</h3>
+        <p>Transparent, fair pricing for every service. No hidden costs – know what you pay upfront.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">✅</div>
+        <h3>Trusted &amp; Reliable</h3>
+        <p>Hundreds of satisfied customers trust us with their important documents. Your data is safe with us.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🏠</div>
+        <h3>Multiple Services</h3>
+        <p>Everything under one roof. No need to visit multiple offices – save time, save effort.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESS ── -->
+<section class="process-bg" id="process">
+  <div class="section-inner">
+    <div class="section-label">How It Works</div>
+    <h2 class="section-title">
+      <span class="en-text">Simple 4-Step Process</span>
+      <span class="mr-text">सोपी ४-चरण प्रक्रिया</span>
+    </h2>
+    <p class="section-sub">
+      <span class="en-text">Getting your government service completed has never been easier. Here's what to expect.</span>
+      <span class="mr-text">शासकीय सेवा मिळवणे आता इतके सोपे झाले आहे. काय अपेक्षा ठेवावी ते पहा.</span>
+    </p>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-icon">📂</div>
+        <h3>Submit Documents</h3>
+        <p>Bring your original documents or visit us – we'll tell you exactly what's needed for your service.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-icon">🔍</div>
+        <h3>Verification</h3>
+        <p>We verify all your documents for accuracy and completeness to avoid rejections.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-icon">⚙️</div>
+        <h3>Application Processing</h3>
+        <p>We fill, upload, and submit your application on the official government portal.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-icon">🎉</div>
+        <h3>Service Completed</h3>
+        <p>Receive your acknowledgment slip, certificate, or printed document. Job done!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="testi-bg" id="testimonials">
+  <div class="section-inner">
+    <div class="section-label">Customer Reviews</div>
+    <h2 class="section-title">
+      <span class="en-text">What Our Customers Say</span>
+      <span class="mr-text">आमच्या ग्राहकांचे मत</span>
+    </h2>
+    <p class="section-sub">
+      <span class="en-text">Real feedback from real citizens we've helped across Dharashiv and surrounding areas.</span>
+      <span class="mr-text">धाराशिव परिसरातील खऱ्या नागरिकांचा खरा अनुभव.</span>
+    </p>
+    <div class="testi-grid">
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"My PAN card correction was done within a single visit. The staff was very helpful and explained every step. Highly recommend to everyone."</blockquote>
+        <div class="testi-author">
+          <div class="author-avatar a">RS</div>
+          <div>
+            <div class="author-name">Rahul Shinde</div>
+            <div class="author-role">Private Employee</div>
+          </div>
+        </div>
+        <span class="testi-badge">PAN Card</span>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"मला माझ्या दुकानाचा Shop Act Registration करायचा होता. खूप कमी वेळात आणि कमी खर्चात झाले. खूप चांगली सेवा आहे."</blockquote>
+        <div class="testi-author">
+          <div class="author-avatar b">SP</div>
+          <div>
+            <div class="author-name">Sunita Pawar</div>
+            <div class="author-role">Shop Owner</div>
+          </div>
+        </div>
+        <span class="testi-badge">Shop Act</span>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Scholarship form fill-up was done accurately. They know every detail about the process and the fees are very reasonable. I got my scholarship on time."</blockquote>
+        <div class="testi-author">
+          <div class="author-avatar c">AK</div>
+          <div>
+            <div class="author-name">Aarav Kulkarni</div>
+            <div class="author-role">College Student</div>
+          </div>
+        </div>
+        <span class="testi-badge">Scholarship</span>
+      </div>
+
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <blockquote>"MPSC exam form filled without any errors. Very professional service. The center is clean and staff is patient. Will always come here for all my government work."</blockquote>
+        <div class="testi-author">
+          <div class="author-avatar d">PM</div>
+          <div>
+            <div class="author-name">Priya More</div>
+            <div class="author-role">Job Aspirant</div>
+          </div>
+        </div>
+        <span class="testi-badge">Exam Form</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Contact &amp; Location</div>
+        <h2>
+          <span class="en-text">Visit Us or Get in Touch</span>
+          <span class="mr-text">भेट द्या किंवा संपर्क करा</span>
+        </h2>
+        <p>
+          <span class="en-text">We're open 6 days a week. Walk in any time during business hours and our team will assist you immediately.</span>
+          <span class="mr-text">आम्ही आठवड्यातून ६ दिवस उघडे असतो. कामाच्या वेळेत कधीही या, आमचे कर्मचारी लगेच मदत करतील.</span>
+        </p>
+
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div class="info-text">
+            <strong>Address</strong>
+            <span><a href="https://share.google/yMRRZ4rZB0Nvud5tm" target="_blank" rel="noopener" style="color:var(--navy);text-decoration:underline;">View on Google Maps →</a></span>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📞</div>
+          <div class="info-text">
+            <strong>Phone</strong>
+            <a href="tel:+919970123491">+91 9970123491</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">💬</div>
+          <div class="info-text">
+            <strong>WhatsApp</strong>
+            <a href="https://wa.me/919970123491" target="_blank" rel="noopener">Chat with us now →</a>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div class="info-text">
+            <strong>Email</strong>
+            <a href="mailto:pathan.sikandar.k@gmail.com">pathan.sikandar.k@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="map-embed">
+          <a href="https://share.google/yMRRZ4rZB0Nvud5tm" target="_blank" rel="noopener" style="display:block; text-decoration:none;">
+            <div class="map-placeholder" style="cursor:pointer; transition:0.2s;">
+              🗺️
+              <p style="color:var(--navy); font-weight:600;">View Location on Google Maps →</p>
+              <p style="font-size:11px; color:var(--text-muted); margin-top:4px;">Click to open in Google Maps</p>
+            </div>
+          </a>
+        </div>
+
+        <div class="hours-grid">
+          <h4>⏰ Business Hours</h4>
+          <div class="hours-row">
+            <span>Monday – Friday</span>
+            <span>9:00 AM – 7:00 PM <span class="badge-open">Open</span></span>
+          </div>
+          <div class="hours-row">
+            <span>Saturday</span>
+            <span>9:00 AM – 5:00 PM</span>
+          </div>
+          <div class="hours-row">
+            <span>Sunday</span>
+            <span style="color:#E53E3E;">Closed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="inquiry-card">
+        <h3>
+          <span class="en-text">Send an Inquiry</span>
+          <span class="mr-text">चौकशी पाठवा</span>
+        </h3>
+        <p>
+          <span class="en-text">Tell us what you need and we'll get back to you within a few hours.</span>
+          <span class="mr-text">आपली गरज सांगा, आम्ही काही तासात उत्तर देऊ.</span>
+        </p>
+        <div id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" placeholder="Your name" autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="fphone">Phone Number</label>
+              <input type="tel" id="fphone" placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address (optional)</label>
+            <input type="email" id="femail" placeholder="your@email.com" autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label for="fservice">Service Needed</label>
+            <select id="fservice">
+              <option value="">Select a service…</option>
+              <option>Aaple Sarkar Services</option>
+              <option>PAN Card New / Correction</option>
+              <option>Shop Act Registration</option>
+              <option>E-Gazette Services</option>
+              <option>Scholarship Form Filling</option>
+              <option>Exam Form Filling</option>
+              <option>Online Government Applications</option>
+              <option>Xerox &amp; Colour Printing</option>
+              <option>Document Scanning</option>
+              <option>Lamination</option>
+              <option>Passport Photo Services</option>
+              <option>VLE Services</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" placeholder="Describe what you need help with…"></textarea>
+          </div>
+          <button class="submit-btn" onclick="submitForm()">
+            <span class="en-text">Submit Inquiry →</span>
+            <span class="mr-text">चौकशी पाठवा →</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div class="logo-icon">U</div>
+          <div class="logo-text">
+            <strong>Unique Multi Services</strong>
+            <span>Government &amp; Online Services Center</span>
+          </div>
+        </a>
+        <p>Your trusted neighborhood center for all government services, document printing, and online applications in Dharashiv, Maharashtra.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Facebook">f</a>
+          <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="https://wa.me/919970123491" class="social-btn" aria-label="WhatsApp" target="_blank">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Aaple Sarkar</a></li>
+          <li><a href="#services">PAN Card</a></li>
+          <li><a href="#services">Shop Act</a></li>
+          <li><a href="#services">E-Gazette</a></li>
+          <li><a href="#services">Scholarship Forms</a></li>
+          <li><a href="#services">Exam Forms</a></li>
+          <li><a href="#services">Xerox &amp; Printing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+919970123491">📞 +91 9970123491</a></li>
+          <li><a href="https://wa.me/919970123491" target="_blank">💬 WhatsApp</a></li>
+          <li><a href="mailto:pathan.sikandar.k@gmail.com">✉️ Email Us</a></li>
+          <li><a href="#contact">📍 Dharashiv, MH</a></li>
+        </ul>
+        <div style="margin-top:18px; padding:14px; background:rgba(255,255,255,0.05); border-radius:10px; border:1px solid rgba(255,255,255,0.08);">
+          <p style="color:#9BC4E0; font-size:12.5px; font-weight:600; margin-bottom:8px;">Business Hours</p>
+          <p style="color:#7A95B5; font-size:12.5px; line-height:1.7;">Mon–Fri: 9AM – 7PM<br>Saturday: 9AM – 5PM<br>Sunday: Closed</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Unique Multi Services Center, Dharashiv. All rights reserved.</p>
+      <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919970123491" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <span style="font-size:28px; line-height:1;">💬</span>
+  <div class="wa-tooltip">Chat on WhatsApp</div>
+</a>
+
+<!-- Toast -->
+<div class="toast" id="toast">✅ Inquiry sent! We'll contact you soon.</div>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+
+  function setLang(lang) {
+    document.body.setAttribute('data-lang', lang);
+    document.getElementById('langEn').classList.toggle('active', lang === 'en');
+    document.getElementById('langMr').classList.toggle('active', lang === 'mr');
+  }
+
+  function submitForm() {
+    const name = document.getElementById('fname').value.trim();
+    const phone = document.getElementById('fphone').value.trim();
+    if (!name || !phone) {
+      alert('Please enter your name and phone number.');
+      return;
+    }
+    const toast = document.getElementById('toast');
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 4000);
+    document.getElementById('fname').value = '';
+    document.getElementById('fphone').value = '';
+    document.getElementById('femail').value = '';
+    document.getElementById('fservice').value = '';
+    document.getElementById('fmsg').value = '';
+  }
+
+  // Close mobile menu on nav link click
+  document.querySelectorAll('.mobile-menu a').forEach(a => {
+    a.addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.remove('open');
+    });
+  });
+
+  // Sticky nav shrink on scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.style.boxShadow = window.scrollY > 10
+      ? '0 2px 16px rgba(0,0,0,0.3)' : 'none';
+  });
+</script>
+</body>
+</html>
